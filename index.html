@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_1c1eb4946a3a1ef102d55131a386d619 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_1c1eb4946a3a1ef102d55131a386d619" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_1c1eb4946a3a1ef102d55131a386d619 = L.map(
+                "map_1c1eb4946a3a1ef102d55131a386d619",
+                {
+                    center: [34.068875000000006, -118.33058750000001],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_6997a1f366a52f43e82c55c25e788d49 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_6997a1f366a52f43e82c55c25e788d49.addTo(map_1c1eb4946a3a1ef102d55131a386d619);
+        
+    
+            var marker_cluster_89cc5f0afa1a9278cc65d2e3a1acd40c = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var marker_29ea41592401f1ae17d7c6208a95808a = L.marker(
+                [34.0522, -118.2437],
+                {
+}
+            ).addTo(marker_cluster_89cc5f0afa1a9278cc65d2e3a1acd40c);
+        
+    
+            var icon_9425beed3db5f6d660d3126bbadcc97d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f40d3adb107e570bd7764b7bd6694a5c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2b30eed1d6a0b30239b240ced553fa78 = $(`<div id="html_2b30eed1d6a0b30239b240ced553fa78" style="width: 100.0%; height: 100.0%;">             <b>Store 101</b><br>             Sales: $0.46M<br>             Income: $85,010<br>             Walk Score: 33<br>             Competitors: 10             </div>`)[0];
+                popup_f40d3adb107e570bd7764b7bd6694a5c.setContent(html_2b30eed1d6a0b30239b240ced553fa78);
+            
+        
+
+        marker_29ea41592401f1ae17d7c6208a95808a.bindPopup(popup_f40d3adb107e570bd7764b7bd6694a5c)
+        ;
+
+        
+    
+    
+                marker_29ea41592401f1ae17d7c6208a95808a.setIcon(icon_9425beed3db5f6d660d3126bbadcc97d);
+            
+    
+            var marker_dc652dd594af9d2724dbd7bd0b76a561 = L.marker(
+                [34.0689, -118.4452],
+                {
+}
+            ).addTo(marker_cluster_89cc5f0afa1a9278cc65d2e3a1acd40c);
+        
+    
+            var icon_16dc5a2fc0a545902eb5ff449ad5345f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b316b4b6c9052d8b6d1dae2fcbf59d90 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3b73659b0ea21522b5cd2ea97f001eab = $(`<div id="html_3b73659b0ea21522b5cd2ea97f001eab" style="width: 100.0%; height: 100.0%;">             <b>Store 102</b><br>             Sales: $0.64M<br>             Income: $102,590<br>             Walk Score: 53<br>             Competitors: 8             </div>`)[0];
+                popup_b316b4b6c9052d8b6d1dae2fcbf59d90.setContent(html_3b73659b0ea21522b5cd2ea97f001eab);
+            
+        
+
+        marker_dc652dd594af9d2724dbd7bd0b76a561.bindPopup(popup_b316b4b6c9052d8b6d1dae2fcbf59d90)
+        ;
+
+        
+    
+    
+                marker_dc652dd594af9d2724dbd7bd0b76a561.setIcon(icon_16dc5a2fc0a545902eb5ff449ad5345f);
+            
+    
+            var marker_e362cf85fcbbf1d2d4769c5f417b7daf = L.marker(
+                [34.1478, -118.1445],
+                {
+}
+            ).addTo(marker_cluster_89cc5f0afa1a9278cc65d2e3a1acd40c);
+        
+    
+            var icon_5e8d77e023431a07e723c48f28a98222 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_811c15360d145011f40e67343663a48f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_308504b8eb1ab7074a1e1ae27358f616 = $(`<div id="html_308504b8eb1ab7074a1e1ae27358f616" style="width: 100.0%; height: 100.0%;">             <b>Store 103</b><br>             Sales: $0.64M<br>             Income: $69,707<br>             Walk Score: 23<br>             Competitors: 5             </div>`)[0];
+                popup_811c15360d145011f40e67343663a48f.setContent(html_308504b8eb1ab7074a1e1ae27358f616);
+            
+        
+
+        marker_e362cf85fcbbf1d2d4769c5f417b7daf.bindPopup(popup_811c15360d145011f40e67343663a48f)
+        ;
+
+        
+    
+    
+                marker_e362cf85fcbbf1d2d4769c5f417b7daf.setIcon(icon_5e8d77e023431a07e723c48f28a98222);
+            
+    
+            var marker_f5800669706ca00ef28df3e78ffa8478 = L.marker(
+                [34.0635, -118.358],
+                {
+}
+            ).addTo(marker_cluster_89cc5f0afa1a9278cc65d2e3a1acd40c);
+        
+    
+            var icon_79ee9db08b6324cb5806ea50f24fd96f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f20383b6aad3a3c75c3d0febd6311cd7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1f50bd6f0910dcf5c32155026f059c91 = $(`<div id="html_1f50bd6f0910dcf5c32155026f059c91" style="width: 100.0%; height: 100.0%;">             <b>Store 104</b><br>             Sales: $0.73M<br>             Income: $82,284<br>             Walk Score: 64<br>             Competitors: 8             </div>`)[0];
+                popup_f20383b6aad3a3c75c3d0febd6311cd7.setContent(html_1f50bd6f0910dcf5c32155026f059c91);
+            
+        
+
+        marker_f5800669706ca00ef28df3e78ffa8478.bindPopup(popup_f20383b6aad3a3c75c3d0febd6311cd7)
+        ;
+
+        
+    
+    
+                marker_f5800669706ca00ef28df3e78ffa8478.setIcon(icon_79ee9db08b6324cb5806ea50f24fd96f);
+            
+    
+            var marker_aadf8a1ac94a3888034c79cfb98c5c8c = L.marker(
+                [34.0736, -118.4004],
+                {
+}
+            ).addTo(marker_cluster_89cc5f0afa1a9278cc65d2e3a1acd40c);
+        
+    
+            var icon_77e654257a2639ba16e4f379ab0b1673 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_784470c4d74b46c84521b98ac0fcfb23 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4a2c465ce55c075e921a925adf4deea0 = $(`<div id="html_4a2c465ce55c075e921a925adf4deea0" style="width: 100.0%; height: 100.0%;">             <b>Store 105</b><br>             Sales: $0.47M<br>             Income: $73,050<br>             Walk Score: 52<br>             Competitors: 12             </div>`)[0];
+                popup_784470c4d74b46c84521b98ac0fcfb23.setContent(html_4a2c465ce55c075e921a925adf4deea0);
+            
+        
+
+        marker_aadf8a1ac94a3888034c79cfb98c5c8c.bindPopup(popup_784470c4d74b46c84521b98ac0fcfb23)
+        ;
+
+        
+    
+    
+                marker_aadf8a1ac94a3888034c79cfb98c5c8c.setIcon(icon_77e654257a2639ba16e4f379ab0b1673);
+            
+    
+            var marker_da82e1028478c52c231cf8590cf123dc = L.marker(
+                [34.0097, -118.4963],
+                {
+}
+            ).addTo(marker_cluster_89cc5f0afa1a9278cc65d2e3a1acd40c);
+        
+    
+            var icon_75e01ee90494c6379d83b916b029b900 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c6c2ea1704bf4cc19c19b063b099ac67 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6da34e4db871818c30f2879a912a6915 = $(`<div id="html_6da34e4db871818c30f2879a912a6915" style="width: 100.0%; height: 100.0%;">             <b>Store 106</b><br>             Sales: $0.83M<br>             Income: $107,070<br>             Walk Score: 85<br>             Competitors: 10             </div>`)[0];
+                popup_c6c2ea1704bf4cc19c19b063b099ac67.setContent(html_6da34e4db871818c30f2879a912a6915);
+            
+        
+
+        marker_da82e1028478c52c231cf8590cf123dc.bindPopup(popup_c6c2ea1704bf4cc19c19b063b099ac67)
+        ;
+
+        
+    
+    
+                marker_da82e1028478c52c231cf8590cf123dc.setIcon(icon_75e01ee90494c6379d83b916b029b900);
+            
+    
+            var marker_4e40fe94a5b8db836f0d4243ee904438 = L.marker(
+                [34.1561, -118.5238],
+                {
+}
+            ).addTo(marker_cluster_89cc5f0afa1a9278cc65d2e3a1acd40c);
+        
+    
+            var icon_e81532b60b5f27fb319aad513fb2bde3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b341d6bd175f93fcbc2434699354f39f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f1fc338f4fddd3894a605aff54c56a7d = $(`<div id="html_f1fc338f4fddd3894a605aff54c56a7d" style="width: 100.0%; height: 100.0%;">             <b>Store 107</b><br>             Sales: $1.14M<br>             Income: $67,193<br>             Walk Score: 56<br>             Competitors: 0             </div>`)[0];
+                popup_b341d6bd175f93fcbc2434699354f39f.setContent(html_f1fc338f4fddd3894a605aff54c56a7d);
+            
+        
+
+        marker_4e40fe94a5b8db836f0d4243ee904438.bindPopup(popup_b341d6bd175f93fcbc2434699354f39f)
+        ;
+
+        
+    
+    
+                marker_4e40fe94a5b8db836f0d4243ee904438.setIcon(icon_e81532b60b5f27fb319aad513fb2bde3);
+            
+    
+            var marker_4e7fc77f79aa2da182a915572e1d2dc1 = L.marker(
+                [33.9792, -118.0328],
+                {
+}
+            ).addTo(marker_cluster_89cc5f0afa1a9278cc65d2e3a1acd40c);
+        
+    
+            var icon_51604f9bdf152366a7ad6cec29e38321 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "shopping-cart",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c3d9b267831177facd6b3cae3f58cd50 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_602b033c9a70b9090dcd6f05ad62702e = $(`<div id="html_602b033c9a70b9090dcd6f05ad62702e" style="width: 100.0%; height: 100.0%;">             <b>Store 108</b><br>             Sales: $0.39M<br>             Income: $88,392<br>             Walk Score: 21<br>             Competitors: 14             </div>`)[0];
+                popup_c3d9b267831177facd6b3cae3f58cd50.setContent(html_602b033c9a70b9090dcd6f05ad62702e);
+            
+        
+
+        marker_4e7fc77f79aa2da182a915572e1d2dc1.bindPopup(popup_c3d9b267831177facd6b3cae3f58cd50)
+        ;
+
+        
+    
+    
+                marker_4e7fc77f79aa2da182a915572e1d2dc1.setIcon(icon_51604f9bdf152366a7ad6cec29e38321);
+            
+    
+            marker_cluster_89cc5f0afa1a9278cc65d2e3a1acd40c.addTo(map_1c1eb4946a3a1ef102d55131a386d619);
+        
+    
+            var marker_978dca1572f0d389d49838680f540287 = L.marker(
+                [34.0522, -118.3437],
+                {
+}
+            ).addTo(map_1c1eb4946a3a1ef102d55131a386d619);
+        
+    
+            var icon_b0ff0299775af2ac4b9a2c849abf3473 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1048d75f09bf78b1f4dc036ee8124a33 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_443e46699311a20495c8c2cf3bd253cb = $(`<div id="html_443e46699311a20495c8c2cf3bd253cb" style="width: 100.0%; height: 100.0%;"><b>Proposed New Site</b></div>`)[0];
+                popup_1048d75f09bf78b1f4dc036ee8124a33.setContent(html_443e46699311a20495c8c2cf3bd253cb);
+            
+        
+
+        marker_978dca1572f0d389d49838680f540287.bindPopup(popup_1048d75f09bf78b1f4dc036ee8124a33)
+        ;
+
+        
+    
+    
+                marker_978dca1572f0d389d49838680f540287.setIcon(icon_b0ff0299775af2ac4b9a2c849abf3473);
+            
+    
+            var heat_map_89063924719d76610ff90624c8c230a7 = L.heatLayer(
+                [[34.0522, -118.2437, 0.45559645645874103], [34.0689, -118.4452, 0.6363300985542463], [34.1478, -118.1445, 0.6378784297807891], [34.0635, -118.358, 0.7309538049570873], [34.0736, -118.4004, 0.4660987084571823], [34.0097, -118.4963, 0.833542193565158], [34.1561, -118.5238, 1.1391411593065355], [33.9792, -118.0328, 0.3886467068184131]],
+                {
+  "minOpacity": 0.5,
+  "maxZoom": 18,
+  "radius": 15,
+  "blur": 25,
+}
+            );
+        
+    
+            heat_map_89063924719d76610ff90624c8c230a7.addTo(map_1c1eb4946a3a1ef102d55131a386d619);
+        
+    
+            var layer_control_e51f94ddaeee5c7e8002383151aa9a86_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_6997a1f366a52f43e82c55c25e788d49,
+                },
+                overlays :  {
+                    "macro_element_89cc5f0afa1a9278cc65d2e3a1acd40c" : marker_cluster_89cc5f0afa1a9278cc65d2e3a1acd40c,
+                    "Sales Heatmap" : heat_map_89063924719d76610ff90624c8c230a7,
+                },
+            };
+            let layer_control_e51f94ddaeee5c7e8002383151aa9a86 = L.control.layers(
+                layer_control_e51f94ddaeee5c7e8002383151aa9a86_layers.base_layers,
+                layer_control_e51f94ddaeee5c7e8002383151aa9a86_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_1c1eb4946a3a1ef102d55131a386d619);
+
+        
+</script>
+</html>
